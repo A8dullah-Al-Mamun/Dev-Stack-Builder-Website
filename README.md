@@ -8,6 +8,7 @@ Live Link : https://dev-stack-mamun.netlify.app/
 ---
 ## Technologies Used
 
+
 - **React.js + Vite** — Used for building the frontend and development environment
 - **TypeScript** — Used for type safety and better code maintainability
 - **Tailwind CSS** — Used for utility-based and responsive styling
