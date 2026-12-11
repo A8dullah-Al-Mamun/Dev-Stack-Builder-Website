@@ -1,7 +1,6 @@
 #  Dev Stack Build Your Ideal Tech Stack
 
 Dev Stack is a modern and responsive web application built with **React, TypeScript, Tailwind CSS, and DaisyUI**. It allows developers to explore different technologies, create their own custom tech stack, and manage selected technologies easily.
-
 The project also includes async data loading from a local JSON file, duplicate prevention, responsive design, and toast notifications for better user interaction.
 
 Live Link : https://dev-stack-mamun.netlify.app/
